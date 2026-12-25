@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# IDE and local settings
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Local datasets and generated model artifacts
+# Collected posture data can contain sensitive movement/pose information.
+data/raw/*.csv
+data/processed/*
+models/*.task
+models/*.joblib
+models/metadata.json
+
+# Generated reports
+reports/*.png
+reports/*.csv
+reports/*.json
